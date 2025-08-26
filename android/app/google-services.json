@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "325956540459",
+    "project_id": "family112016",
+    "storage_bucket": "family112016.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:325956540459:android:7549f42a3aef6daa7ff26e",
+        "android_client_info": {
+          "package_name": "com.example.family_notification_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzI5o5u01W9BkmQwNYhF2yX2f2oS8dcCg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

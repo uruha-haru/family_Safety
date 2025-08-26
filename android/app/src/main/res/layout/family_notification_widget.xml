@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="@drawable/widget_background"
+    android:padding="4dp">
+
+    <!-- おはようボタン -->
+    <TextView
+        android:id="@+id/morning_button"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginEnd="2dp"
+        android:text="☀️ おはよう"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#2E2E2E"
+        android:background="@drawable/morning_button_background"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- おやすみボタン -->
+    <TextView
+        android:id="@+id/night_button"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginStart="2dp"
+        android:layout_marginEnd="2dp"
+        android:text="🌙 おやすみ"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/night_button_background"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- 緊急ボタン -->
+    <TextView
+        android:id="@+id/emergency_button"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginStart="2dp"
+        android:text="🚨 緊急"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/emergency_button_background"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true" />
+
+</LinearLayout>
