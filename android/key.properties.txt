@@ -1,0 +1,4 @@
+storePassword=yourpassword
+keyPassword=yourkeypassword
+keyAlias=family_key
+storeFile=C:/Users/s_har/family_keystore.jks

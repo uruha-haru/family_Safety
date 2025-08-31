@@ -3,56 +3,102 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="horizontal"
-    android:background="@drawable/widget_background"
-    android:padding="4dp">
+    android:gravity="center"
+    android:padding="4dp"
+    android:background="#F5F5F5">
 
-    <!-- おはようボタン -->
-    <TextView
+    <!-- 1列目: おはようボタン -->
+    <LinearLayout
         android:id="@+id/morning_button"
         android:layout_width="0dp"
         android:layout_height="match_parent"
         android:layout_weight="1"
-        android:layout_marginEnd="2dp"
-        android:text="☀️ おはよう"
-        android:textSize="12sp"
-        android:textStyle="bold"
-        android:textColor="#2E2E2E"
-        android:background="@drawable/morning_button_background"
+        android:background="@drawable/btn_morning_normal"
+        android:orientation="vertical"
         android:gravity="center"
-        android:clickable="true"
-        android:focusable="true" />
+        android:padding="4dp"
+        android:layout_marginEnd="2dp">
+        
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_sun"
+            android:contentDescription="@string/sun_icon"
+            android:layout_marginBottom="2dp"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"/>
+            
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="おは\nよう"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:lineSpacingExtra="2dp"/>
+    </LinearLayout>
 
-    <!-- おやすみボタン -->
-    <TextView
+    <!-- 2列目: おやすみボタン -->
+    <LinearLayout
         android:id="@+id/night_button"
         android:layout_width="0dp"
         android:layout_height="match_parent"
         android:layout_weight="1"
-        android:layout_marginStart="2dp"
-        android:layout_marginEnd="2dp"
-        android:text="🌙 おやすみ"
-        android:textSize="12sp"
-        android:textStyle="bold"
-        android:textColor="#FFFFFF"
-        android:background="@drawable/night_button_background"
+        android:background="@drawable/btn_night_normal"
+        android:orientation="vertical"
         android:gravity="center"
-        android:clickable="true"
-        android:focusable="true" />
+        android:padding="4dp"
+        android:layout_marginHorizontal="2dp">
+        
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_moon"
+            android:contentDescription="@string/moon_icon"
+            android:layout_marginBottom="2dp"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"/>
+            
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="おや\nすみ"
+            android:textColor="#333333"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:lineSpacingExtra="2dp"/>
+    </LinearLayout>
 
-    <!-- 緊急ボタン -->
-    <TextView
+    <!-- 3列目: 緊急ボタン -->
+    <LinearLayout
         android:id="@+id/emergency_button"
         android:layout_width="0dp"
         android:layout_height="match_parent"
         android:layout_weight="1"
-        android:layout_marginStart="2dp"
-        android:text="🚨 緊急"
-        android:textSize="12sp"
-        android:textStyle="bold"
-        android:textColor="#FFFFFF"
-        android:background="@drawable/emergency_button_background"
+        android:background="@drawable/btn_emergency_normal"
+        android:orientation="vertical"
         android:gravity="center"
-        android:clickable="true"
-        android:focusable="true" />
-
+        android:padding="4dp"
+        android:layout_marginStart="2dp">
+        
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_siren"
+            android:contentDescription="@string/siren_icon"
+            android:layout_marginBottom="2dp"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"/>
+            
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="緊急"
+            android:textColor="#D32F2F"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"/>
+    </LinearLayout>
 </LinearLayout>

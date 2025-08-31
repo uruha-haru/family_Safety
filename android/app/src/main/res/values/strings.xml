@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">家族通知アプリ</string>
+    <string name="morning_button_desc">おはようボタン</string>
+    <string name="night_button_desc">おやすみボタン</string>
+    <string name="emergency_button_desc">緊急ボタン</string>
+    <string name="sun_icon">太陽</string>
+    <string name="moon_icon">月</string>
+    <string name="siren_icon">サイレン</string>
+</resources>
